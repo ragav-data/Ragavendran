@@ -97,8 +97,8 @@ and building my technical foundation.
 
 ## 🤝 Connect With Me
 
-- LinkedIn: [Add LinkedIn URL]
-- Email: [Add your preferred public email]
+- LinkedIn: www.linkedin.com/in/ragavendran-s-a2051a106
+- Email: ragavan969@gmail.com
 
 ## 📖 Learning Philosophy
 
